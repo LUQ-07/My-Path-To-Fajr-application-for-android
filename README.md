@@ -9,3 +9,6 @@
 
 ## التحميل:
 يمكنك تحميل ملف الـ APK الخاص بالتطبيق مباشرة عبر قسم Releases.
+
+## The Source Code Of Appliction:
+- https://github.com/LUQ-07/my_path_to_fajr
